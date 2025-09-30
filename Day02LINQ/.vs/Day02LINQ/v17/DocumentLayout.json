@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\assignment3\\Day02LINQ\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{52ABDC6E-EA53-46CD-BB9A-EE0407BDFEF9}|Assignment\\Assignment.csproj|e:\\assignment3\\day02linq\\assignment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52ABDC6E-EA53-46CD-BB9A-EE0407BDFEF9}|Assignment\\Assignment.csproj|solutionrelative:assignment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52ABDC6E-EA53-46CD-BB9A-EE0407BDFEF9}|Assignment\\Assignment.csproj|e:\\assignment3\\day02linq\\assignment\\angramcomparer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52ABDC6E-EA53-46CD-BB9A-EE0407BDFEF9}|Assignment\\Assignment.csproj|solutionrelative:assignment\\angramcomparer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AngramComparer.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day02LINQ\\Assignment\\AngramComparer.cs",
+              "RelativeDocumentMoniker": "Assignment\\AngramComparer.cs",
+              "ToolTip": "E:\\assignment3\\Day02LINQ\\Assignment\\AngramComparer.cs",
+              "RelativeToolTip": "Assignment\\AngramComparer.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T05:49:16.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day02LINQ\\Assignment\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment\\Program.cs",
+              "ToolTip": "E:\\assignment3\\Day02LINQ\\Assignment\\Program.cs",
+              "RelativeToolTip": "Assignment\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwFYBAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T05:29:35.71Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
